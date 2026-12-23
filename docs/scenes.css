@@ -1,23 +1,5 @@
-/* 2027 additions to the 2026 layout: the mission-scene carousel, the tentative banner,
+/* 2027 additions to the 2026 layout: the mission-scene carousel,
  * the speakers notice and the Areas of Focus cards. */
-
-/* ---------- tentative banner (hero) ---------- */
-.tentative-banner {
-    margin: -0.4em auto 1.4em;
-    padding: 0.45em 1.1em;
-    width: fit-content;
-    max-width: calc(100% - 32px);
-    border: 1px solid rgba(255, 177, 74, 0.7);
-    border-radius: 999px;
-    background: rgba(255, 177, 74, 0.12);
-    color: #ffcf8a;
-    font-family: 'Montserrat', sans-serif;
-    font-weight: 900;
-    font-size: 0.85em;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    text-align: center;
-}
 
 /* ---------- hero buttons: smaller, in the countdown's pink ---------- */
 .hero .cta-button {
