@@ -9,6 +9,33 @@
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"> <!-- Font Awesome CDN -->
     <style>
+        /* Notice shown while the submission guidelines and dates are not yet published */
+        .coming-soon-card {
+            max-width: 640px;
+            margin: 3em auto;
+            padding: 2.4em 2em;
+            text-align: center;
+            background: #fff;
+            border-radius: 8px;
+            border-top: 4px solid rgb(251, 96, 135);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+        }
+        main .coming-soon-card i {
+            font-size: 2em;
+            color: rgb(251, 96, 135);
+        }
+        main .coming-soon-card h2 {
+            margin: 0.5em 0 0.3em;
+        }
+        main .coming-soon-card .coming-soon-title {
+            font-size: 1.4em;
+            font-weight: 700;
+            color: rgb(251, 96, 135);
+            margin: 0 0 0.4em;
+        }
+        .coming-soon-card p {
+            margin: 0;
+        }
         /* Basic table styling */
         .schedule-table {
             width: 90%;
@@ -427,115 +454,15 @@
                                 </div>
                             </div>
 
-                            <!-- Submission Guidelines Section -->
-                            <section id="submission-guidelines" class="content-section" style="margin: 3em auto; max-width: 1200px;">
-                                <h2 style="text-align: center; margin-bottom: 2em;"><i class="fas fa-clipboard-list"></i> Submission Guidelines</h2>
-                                
-                                <div class="submission-info-container">
-                                    <table class="submission-info-table" style="width: 100%; border-collapse: collapse; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
-                                        <thead>
-                                            <tr style="background: linear-gradient(135deg, #0f2027 0%, #203a43 55%, #2c5364 100%);">
-                                                <th colspan="2" style="padding: 1em; color: white; font-size: 1.2em; text-align: center;">Detailed Submission Information</th>
-                                            </tr>
-                                        </thead>
-                                        <tbody>
-                                            <tr style="background: #f8f9fa;">
-                                                <td style="padding: 1em; font-weight: bold; width: 25%; border: 1px solid #dee2e6;"><i class="fas fa-file-alt"></i> Publication</td>
-                                                <td style="padding: 1em; border: 1px solid #dee2e6; text-align: justify;">
-                                                    Papers will be fully peer reviewed and accepted <strong>long</strong> papers will be published in the proceedings of CVPR 2027 Workshops.
-                                                    Accepted <strong>short</strong> papers will be published in the workshop website and advertised as part of the workshop program.
-                                                    See <a href="#key-dates" style="color: #00bcd4; font-weight: 600;">key dates</a> for submission deadlines and notification timelines.
-                                                </td>
-                                            </tr>
-                                            <tr>
-                                                <td style="padding: 1em; font-weight: bold; border: 1px solid #dee2e6;"><i class="fas fa-check-circle"></i> Policies</td>
-                                                <td style="padding: 1em; border: 1px solid #dee2e6; text-align: justify;">
-                                                    AI4Space follows the <a href=" https://cvpr.thecvf.com/Conferences/2027/AuthorGuidelines" style="color: #00bcd4; font-weight: 600;">submission policies</a> of CVPR 2027. Submissions must be original and not under review elsewhere. Reviewing is double blind and authors should not include identifying information in their manuscripts (selecting the reviewing option in the LaTeX template will take care of that). For more details, please refer to the CVPR 2027 submission guidelines.
-                                                </td>
-                                            </tr>
-                                            <tr style="background: #f8f9fa;">
-                                                <td style="padding: 1em; font-weight: bold; border: 1px solid #dee2e6;"><i class="fas fa-sync-alt"></i> Resubmissions</td>
-                                                <td style="padding: 1em; border: 1px solid #dee2e6; text-align: justify;">
-                                                    We encourage submissions rejected from the main CVPR conference to AI4Space, as the workshop provides a more focused venue for space-related research. Authors are welcome to submit revised versions of their work.
-                                                </td>
-                                            </tr>
-                                            <tr>
-                                                <td style="padding: 1em; font-weight: bold; border: 1px solid #dee2e6;"><i class="fas fa-user-friends"></i> Presentation</td>
-                                                <td style="padding: 1em; border: 1px solid #dee2e6; text-align: justify;">
-                                                    <strong>Accepted AI4Space papers are expected to be presented in person</strong> at the workshop, co-located with <a href="https://cvpr.thecvf.com/Conferences/2027" target="_blank" style="color: #00bcd4; font-weight: 600;" rel="noopener noreferrer">CVPR&nbsp;2027</a>
-                                                </td>
-                                            </tr>
-                                            <tr style="background: #f8f9fa;">
-                                                <td style="padding: 1em; font-weight: bold; border: 1px solid #dee2e6;"><i class="fas fa-plane"></i> Travel</td>
-                                                <td style="padding: 1em; border: 1px solid #dee2e6; text-align: justify;">
-                                                    Invitation letters for travel should be requested via the main conference page.
-                                                </td>
-                                            </tr>
-                                            <tr>
-                                                <td style="padding: 1em; font-weight: bold; border: 1px solid #dee2e6;"><i class="fas fa-dove"></i> Ethics</td>
-                                                <td style="padding: 1em; border: 1px solid #dee2e6; text-align: justify;">
-                                                    All papers submitted at this workshop must target peaceful usage of AI for space.
-                                                </td>
-                                            </tr>
-                                            <tr style="background: #f8f9fa;">
-                                                <td style="padding: 1em; font-weight: bold; border: 1px solid #dee2e6;"><i class="fas fa-upload"></i> Submission Portal</td>
-                                                <td style="padding: 1em; border: 1px solid #dee2e6; text-align: justify;">
-                                                    Submissions will be handled through the OpenReview submission system.
-
-                                                    <div style="margin-top: 0.3em;">
-                                                    <a href="https://openreview.net/group?id=thecvf.com/CVPR/2027/Workshop/AI4Space"
-                                                    target="_blank"
-                                                    style="color: #00bcd4; font-weight: bold;">
-                                                    Click here to submit your paper
-                                                    </a>
-                                                </div>
-                                                </td>
-                                            </tr>
-                                        </tbody>
-                                    </table>
+                            <!-- Submission guidelines and key dates: hidden until announced -->
+                            <section id="submission-guidelines" class="content-section">
+                                <div class="coming-soon-card">
+                                    <i class="fas fa-clipboard-list" aria-hidden="true"></i>
+                                    <h2>Submission Guidelines &amp; Timeline</h2>
+                                    <p class="coming-soon-title">Coming soon!</p>
+                                    <p>Submission instructions and key dates for CVPR 2027 will be published here.</p>
                                 </div>
                             </section>
-
-                            <section id="key-dates" class="content-section" align="center">
-                                <table style="width: 900px; max-width: 100%; border-collapse: collapse; box-shadow: 0 2px 8px rgba(0,0,0,0.1); margin: 1em auto;">
-                                    <thead>
-                                        <tr style="background: linear-gradient(135deg, #0f2027 0%, #203a43 55%, #2c5364 100%);">
-                                            <th colspan="2" style="padding: 1em; color: white; font-size: 1.2em; text-align: center;">🚀 Key Dates</th>
-                                        </tr>
-                                    </thead>
-                                    <tbody>
-                                        <tr style="background: #f8f9fa;">
-                                            <th style="padding: 1em; font-weight: bold; width: 50%; border: 1px solid #dee2e6; text-align: left;">Paper submission (start)</th>
-                                            <td style="padding: 1em; border: 1px solid #dee2e6;">Dec 23, 2026</td>
-                                        </tr>
-                                        <tr>
-                                            <th style="padding: 1em; font-weight: bold; border: 1px solid #dee2e6; text-align: left;">Paper submission deadline</th>
-                                            <td style="padding: 1em; border: 1px solid #dee2e6;">
-                                                Feb 21, 2027
-                                            </td>
-                                        </tr>
-                                        <tr style="background: #f8f9fa;">
-                                            <th style="padding: 1em; font-weight: bold; border: 1px solid #dee2e6; text-align: left;">Reviewing starts</th>
-                                            <td style="padding: 1em; border: 1px solid #dee2e6;">Feb 22, 2027</td>
-                                        </tr>
-                                        <tr>
-                                            <th style="padding: 1em; font-weight: bold; border: 1px solid #dee2e6; text-align: left;">Reviews due</th>
-                                            <td style="padding: 1em; border: 1px solid #dee2e6;">Mar 14, 2027</td>
-                                        </tr>
-                                        <tr style="background: #f8f9fa;">
-                                            <th style="padding: 1em; font-weight: bold; border: 1px solid #dee2e6; text-align: left;">Paper decisions</th>
-                                            <td style="padding: 1em; border: 1px solid #dee2e6;">Mar 21, 2027</td>
-                                        </tr>
-                                        <tr>
-                                            <th style="padding: 1em; font-weight: bold; border: 1px solid #dee2e6; text-align: left;">Camera-ready submission</th>
-                                            <td style="padding: 1em; border: 1px solid #dee2e6;">Apr 23, 2027</td>
-                                        </tr>
-                                        <tr style="background: #f8f9fa;">
-                                            <th style="padding: 1em; font-weight: bold; border: 1px solid #dee2e6; text-align: left;">Finalized workshop program</th>
-                                            <td style="padding: 1em; border: 1px solid #dee2e6;">May 2, 2027</td>
-                                        </tr>
-                                    </tbody>
-                                </table>
 
 
                         </section>
