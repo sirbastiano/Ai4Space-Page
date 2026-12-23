@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Program - AI4Space @ CVPR 2027</title>
+    <link rel="stylesheet" href="style.css?v=20260604b">
+    <link rel="stylesheet" href="countdown-style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@900&display=swap" rel="stylesheet">
+    <style>
+        .event-info {
+            text-align: center;
+            color: #666;
+            font-size: 0.95em;
+            margin-bottom: 40px;
+            letter-spacing: 0.02em;
+        }
+        .event-info span {
+            margin: 0 10px;
+        }
+
+        .schedule {
+            max-width: 760px;
+            margin: 0 auto;
+        }
+
+        .coming-soon {
+            max-width: 760px;
+            margin: 0 auto 32px;
+            padding: 14px 18px;
+            border-left: 4px solid rgb(251, 96, 135);
+            background: rgba(251, 96, 135, 0.07);
+            border-radius: 6px;
+            color: #444;
+            font-size: 0.92em;
+            line-height: 1.55;
+        }
+        .coming-soon strong {
+            color: rgb(251, 96, 135);
+        }
+
+        .sched-row {
+            padding: 16px 0;
+            border-top: 1px solid #eee;
+        }
+        .sched-row:last-child {
+            border-bottom: 1px solid #eee;
+        }
+
+        .sched-label {
+            font-size: 0.68em;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: #aaa;
+            margin-bottom: 3px;
+        }
+
+        .sched-title {
+            font-size: 0.97em;
+            font-weight: 700;
+            color: #1a1a1a;
+            margin: 0;
+        }
+
+        .sched-note {
+            font-size: 0.85em;
+            color: #777;
+            margin: 4px 0 0;
+        }
+    </style>
+</head>
+<body>
+    <div id="app">
+        <header style="max-height: 10em;">
+            <nav class="navbar">
+                <div class="navbar-container">
+                    <a href="index.html" class="navbar-logo">AI4Space</a>
+                    <button class="menu-icon" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-navigation">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                    <ul class="nav-menu" id="primary-navigation" aria-hidden="true">
+                        <li class="nav-item"><a href="index.html" class="nav-links">Overview</a></li>
+                        <li class="nav-item"><a href="program.html" class="nav-links">Program</a></li>
+                        <li class="nav-item"><a href="call4paper.html" class="nav-links">Call for Papers</a></li>
+                        <li class="nav-item"><a href="challenge.html" class="nav-links">Challenge</a></li>
+                        <li class="nav-item"><a href="committee.html" class="nav-links">Organizing Committee</a></li>
+                        <li class="nav-item"><a href="index.html#contact" class="nav-links">Contact</a></li>
+                    </ul>
+                </div>
+            </nav>
+            <div class="hero">
+                <h1>Workshop Program</h1>
+            </div>
+        </header>
+
+        <main>
+            <section id="program-schedule" class="content-section">
+
+                <div class="event-info">
+                    <span>CVPR 2027</span>&middot;
+                    <span>Full-day workshop</span>&middot;
+                    <span>Date and room TBA</span>
+                </div>
+
+                <p class="coming-soon"><strong>More details coming soon.</strong> Speakers and times will be announced closer to CVPR 2027.</p>
+
+                <div class="schedule">
+
+                    <div class="sched-row">
+                        <div class="sched-label">Opening</div>
+                        <p class="sched-title">Welcome &amp; Opening Remarks</p>
+                    </div>
+
+                    <div class="sched-row">
+                        <div class="sched-label">Keynotes</div>
+                        <p class="sched-title">Invited talks</p>
+                        <p class="sched-note">Distributed autonomy in space operations and Earth observation · Disruptive computing and sensing for edge AI in space · Automating satellite manufacturing and design · AI for risk-aware decision making in space robotics</p>
+                    </div>
+
+                    <div class="sched-row">
+                        <div class="sched-label">Papers</div>
+                        <p class="sched-title">Paper presentations and poster sessions</p>
+                    </div>
+
+                    <div class="sched-row">
+                        <div class="sched-label">Discussion</div>
+                        <p class="sched-title">Fishbowl Session</p>
+                    </div>
+
+                    <div class="sched-row">
+                        <div class="sched-label">Closing</div>
+                        <p class="sched-title">Challenge Awards &amp; Closing Remarks</p>
+                    </div>
+
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2027 AI4Space Workshop @ CVPR. All rights reserved. Charting new territories in AI.</p>
+        </footer>
+    </div>
+
+    <script src="animation.js"></script>
+    <script src="countdown.js"></script>
+    <script src="app.js?v=20260604c"></script>
+</body>
+</html>
