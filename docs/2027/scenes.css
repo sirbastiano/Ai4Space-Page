@@ -1,5 +1,5 @@
 /* 2027 additions to the 2026 layout: the mission-scene carousel, the tentative banner,
- * keynote talk titles and the Areas of Focus cards. */
+ * the speakers notice and the Areas of Focus cards. */
 
 /* ---------- tentative banner (hero) ---------- */
 .tentative-banner {
@@ -190,12 +190,32 @@
     .scene-panel h3 { font-size: 1.25em; }
 }
 
-/* ---------- keynote talk titles ---------- */
-.speaker-card .speaker-talk {
-    font-style: italic;
-    font-weight: 700;
-    margin: 0 0 0.8em;
+/* ---------- speakers not yet announced ---------- */
+.announce-soon {
+    align-items: center;
+    max-width: 640px;
+    margin: 2em auto 0;
+    padding: 2.4em 2em;
+    text-align: center;
+    border-top: 4px solid rgb(251, 96, 135);
 }
+
+.announce-soon:hover { transform: none; }    /* a notice, not a clickable card */
+
+main .announce-soon i {
+    font-size: 2em;
+    color: rgb(251, 96, 135);
+    margin-bottom: 0.5em;
+}
+
+main .announce-soon .announce-title {
+    font-size: 1.5em;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin: 0 0 0.4em;
+}
+
+.announce-soon p { margin: 0; }
 
 /* ---------- areas of focus ---------- */
 .focus-section h2 { text-align: center; }
