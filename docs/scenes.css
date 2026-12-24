@@ -287,3 +287,17 @@ main a.focus-cta:hover { color: #fff; }
     .focus-spotlights { grid-template-columns: 1fr; }
     .focus-grid { grid-template-columns: 1fr; }
 }
+
+/* ---------- CVPR dates and venue under the hero title ---------- */
+.hero-venue {
+  text-align: center;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  margin: 0.4em 0 1.2em;
+  color: rgba(255, 255, 255, 0.9);
+}
+.hero-venue span { white-space: nowrap; }
+.hero-venue i { color: rgb(251, 96, 135); margin-right: 0.3em; }
+.hero-venue-sep { margin: 0 0.5em; opacity: 0.6; }
